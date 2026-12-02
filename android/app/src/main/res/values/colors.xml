@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sama dengan AppColors di lib/core/theme.dart -->
+    <color name="se_background">#F6F5F2</color>
+    <color name="se_mark">#1F1E1B</color>
+    <color name="se_bolt">#F5B83D</color>
+</resources>
